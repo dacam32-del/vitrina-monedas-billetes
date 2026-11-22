@@ -1559,5 +1559,161 @@
       "/workspace/monedas-billetes/originales/lote-reenvio2/df9e67722ecf97d59084cdd2400b45b3026eab8f297c3e65b372e8d93bcb5c71.jpg",
       "/workspace/monedas-billetes/originales/lote-reenvio2/be1382b85a6e409b9f6120184b1a5cc4345e74d38d9ed59686b4dde1257a7c79.jpg"
     ]
+  },
+  {
+    "id": "NUM-028",
+    "tipo": "Moneda",
+    "nombre": "Quarter Washington 1997-D",
+    "pais": "Estados Unidos",
+    "continente": "América del Norte",
+    "denominacion": "1/4 Dólar (25 centavos)",
+    "anio": "1997",
+    "catalogo": "KM# A164a · N# 55 · PCGS# 5941",
+    "ceca": "United States Mint, Denver (D)",
+    "material": "Cuproníquel sobre núcleo de cobre",
+    "peso": "5,67 g",
+    "diametro": "24,3 mm",
+    "tirada": "599.680.000",
+    "anverso": "Busto de George Washington a la izquierda, fecha 1997 y ceca D a la derecha del lazo",
+    "reverso": "Águila con las alas abiertas sobre un haz de flechas y ramos de olivo",
+    "estado": "VG",
+    "estado_detalle": "VG – F (muy sucia o con pátina, detalles del cabello y del águila desgastados, manchas verdosas). Canto aparentemente normal, sin golpe fuera de centro.",
+    "rareza": "Muy común (tiraje 599.680.000)",
+    "origen_estimacion": "Internacional (solo referencia)",
+    "valor_internacional_usd": "0,25 – 1,90",
+    "valor_internacional_clp": "248 – 1.886",
+    "venta_chile_clp": "1.000 – 2.000",
+    "stock": 1,
+    "dolar": "992,48 CLP (22-11-2026)",
+    "fecha": "2026-11-22",
+    "descripcion": "Quarter Washington de 1997 acuñado en Denver (ceca D confirmada junto a la coleta), KM# A164a, N# 55, PCGS# 5941, cuproníquel sobre cobre, 5,67 g y 24,3 mm, tiraje 599.680.000: pieza muy común. Circulada, con mucha suciedad o pátina y manchas verdosas; estado aproximado VG–F. No es duplicado de NUM-008 (quarter 1982-D). Sin errores de acuñación visibles en las fotos (sin doble acuñación evidente en LIBERTY ni en IN GOD WE TRUST, sin grieta de cuño clara ni golpe fuera de centro; el canto se ve normal). Un pequeño marco o merma en el borde derecho del anverso parece suciedad o desgaste, no un CUD. Sin ventas cerradas ni anuncios con precio legible en Chile (Mercado Libre Chile bloqueó la consulta). En el extranjero, Numista cotiza el 1997-D a USD 0,25–0,26 de G a AU y USD 0,99 en UNC. Ventas realizadas en eBay de ejemplares circulados/sin graduar (PriceCharting / CoinValueChecker, 2026): USD 0,99 (25-10-2026), 1,28 (27-06-2026), 1,48 (06-09-2026 y 11-10-2026) y 1,90 (09-10-2026). PriceCharting indica un ungraded de USD 1,89. La estimación en Chile se alinea con NUM-008 (1982-D en F, $1.000–2.500) y se deja un poco más baja por el sucio y el grado VG–F.",
+    "notas": "Sin errores de acuñación visibles en las fotos. El 1997-D no es una fecha clave; CONECA no lista un DDO/DDR atribuido de 1997-D, y no se aprecia doubling de cubo, grieta de cuño ni descentrado. La suciedad y las manchas no son error de ceca. Sin ventas cerradas verificables en Chile.",
+    "precios_por_estado": {
+      "VG": "1.000 – 2.000",
+      "F": "1.000 – 2.000",
+      "VF": "1.000 – 2.500",
+      "XF": "1.500 – 3.000",
+      "AU": "2.000 – 4.000",
+      "UNC": "3.000 – 8.000"
+    },
+    "referencias": [
+      {
+        "tipo": "Catálogo internacional",
+        "fuente": "Numista N# 55",
+        "url": "https://en.numista.com/catalogue/pieces55.html",
+        "precio_usd": "0,25 (G/VG) – 0,26 (F–AU) – 0,99 (UNC)",
+        "precio_clp": "248 – 258 (circulado); 983 (UNC)",
+        "estado": "G–UNC",
+        "nota": "1997 D, tiraje 599.680.000, KM# A164a. Valores de catálogo / usuarios Numista, no una venta de este ejemplar."
+      },
+      {
+        "tipo": "Remate internacional",
+        "fuente": "eBay (PriceCharting y CoinValueChecker, ventas)",
+        "url": "https://www.pricecharting.com/game/coins-washington-quarter/1997-d",
+        "precio_usd": "0,99 – 1,90",
+        "precio_clp": "983 – 1.886",
+        "estado": "Circulado / ungraded",
+        "nota": "Ventas 2026 de ejemplares circulados: USD 0,99 (25-10-2026), 1,28 (27-06-2026), 1,48 (06-09-2026 y 11-10-2026) y 1,90 (09-10-2026). PriceCharting ungraded USD 1,89. No es el mercado chileno."
+      },
+      {
+        "tipo": "Catálogo internacional",
+        "fuente": "PCGS CoinFacts",
+        "url": "https://www.pcgs.com/coinfacts/coin/1997-d-25c/5941",
+        "nota": "PCGS# 5941; moneda de circulación muy común. La prima aparece sobre todo en MS66 o superior, no en VG–F."
+      },
+      {
+        "tipo": "Catálogo internacional",
+        "fuente": "CoinValueChecker",
+        "url": "https://www.coinvaluechecker.com/how-much-is-a-1997-quarter-worth/",
+        "precio_usd": "0,25",
+        "precio_clp": "248",
+        "estado": "G–F",
+        "nota": "1997-D: G a F USD 0,25 (casi el facial). Las primas empiezan en AU/UNC."
+      }
+    ],
+    "fotos": [
+      "/workspace/monedas-billetes/originales/lote-2026-11-22/b8c90019a0b4f5606dc1924b78687db7636f4e13a8a22a958a224d8130db50dd.jpg",
+      "/workspace/monedas-billetes/originales/lote-2026-11-22/da7690482440f8efee70c39ac1b095d6215f5756f1cc06469a33a2476d340947.jpg"
+    ]
+  },
+  {
+    "id": "NUM-029",
+    "tipo": "Moneda",
+    "nombre": "10 Cash Tai-Ching-Ti-Kuo (丁未, 1907)",
+    "pais": "China",
+    "continente": "Asia",
+    "denominacion": "10 Cash / 10 wén (當制錢十文)",
+    "anio": "1907",
+    "catalogo": "Y# 10.5 (probable) · Y# 10.3/10.4 posible · N# 15604",
+    "ceca": "Casa de Moneda de Tianjin (Tientsin Central Mint), sin marca provincial",
+    "material": "Cobre",
+    "peso": "7,36 g (catálogo Numista; verificar 7–7,5 g)",
+    "diametro": "28 mm (verificar)",
+    "tirada": "No publicada para esta emisión general",
+    "anverso": "大清銅幣 (leído de arriba abajo y de derecha a izquierda), fecha cíclica 丁未 (1907) a las 3 y las 9, leyendas en manchú arriba y 當制錢十文 abajo; sin carácter de provincia en el centro y sin 戶部",
+    "reverso": "Dragón frente a una perla; arriba 光緒年造 (por la fecha, reinado de Guangxu); abajo TAI-CHING-TI-KUO COPPER COIN",
+    "estado": "F",
+    "estado_detalle": "F – VF (circulada, relieves del dragón y de 大清銅幣 aún claros). Dos golpes o muescas en el canto (uno visible en cada cara, arriba y a la derecha) y algo de verdín. El daño del canto es posterior a la acuñación (PMD), no un error de ceca.",
+    "rareza": "Común si es auténtica (emisión general de Tianjin; Y# 10.5 es la variedad más frecuente de 1907)",
+    "origen_estimacion": "Internacional (solo referencia)",
+    "valor_internacional_usd": "1,70 – 3,47",
+    "valor_internacional_clp": "1.687 – 3.444",
+    "venta_chile_clp": "4.000 – 8.000",
+    "stock": 1,
+    "dolar": "992,48 CLP (22-11-2026)",
+    "fecha": "2026-11-22",
+    "descripcion": "Cobre de 10 cash del Imperio Qing, tipo Tai-Ching-Ti-Kuo Copper Coin / 大清銅幣, año cíclico 丁未 (1907, año 44), 10 wén (當制錢十文 se lee en el exergo). Sin carácter de ceca provincial en el centro ni 戶部: corresponde a la emisión general de la Casa de Moneda de Tianjin, N# 15604. Se distinguen al menos tres puntos en relieve que dividen la leyenda exterior, por lo que la variedad más probable es Y# 10.5 (cuatro puntos; el cuarto no se confirma del todo en las fotos). Si no tuviera el cuarto punto, podría ser Y# 10.3 (sin punto después de KUO) o Y# 10.4 (con punto después de KUO); la zona de KUO no se lee con claridad por el encuadre y el desgaste. Catálogo: unos 7,36 g y 28 mm (hay ejemplares publicados entre unos 6,5 g y 7,6 g). Hay muchas falsificaciones modernas de este tipo: conviene pesar (unos 7–7,5 g) y medir el diámetro (unos 28 mm) antes de tratarla como auténtica. El aspecto (caracteres, dragón, leyenda inglesa y círculo de perlas) es compatible con el tipo genuino, pero la autenticidad no se puede certificar solo con fotos. Estado F–VF, con dos muescas en el canto y verdín, que bajan un poco el precio. No es duplicado de NUM-018 (Guangxu Yuanbao de Zhejiang, otro tipo y probable réplica) ni de NUM-012 (réplica de Kangxi Tongbao). Sin ventas cerradas ni anuncios con precio legible en Chile. En Numista, Y# 10.5 cotiza G USD 0,38, VG 1,10, F 1,70, VF 3,30 y XF 6,90. Ventas de subasta del tipo (sin precisar variedad): VF USD 3,47 (Pesek, 10-08-2026); XF USD 5,90 (Katz, 27-02-2026); AU USD 6,36 y 9,63 (Katz, 2022). Varios lotes XF quedaron desertos. En eBay hay anuncios (no ventas) de ejemplares del tipo 1907 entre unos USD 9 y 70. La estimación en Chile ($4.000–8.000) es solo eso: un rango local por encima del catálogo internacional, habitual en monedas antiguas extranjeras, recortado por las muescas y el verdín, y sujeto a que el peso y el diámetro confirmen que no es una falsificación.",
+    "notas": "Sin errores de acuñación visibles. Las dos muescas del canto y el verdín son daño / conservación, no variedad de ceca. Autenticidad no certificada: hay muchas réplicas modernas; verificar peso (unos 7–7,5 g) y diámetro (unos 28 mm). Sin ventas cerradas verificables en Chile.",
+    "precios_por_estado": {
+      "G": "2.000 – 4.000",
+      "VG": "3.000 – 5.000",
+      "F": "4.000 – 7.000",
+      "VF": "4.000 – 8.000",
+      "XF": "6.000 – 12.000",
+      "AU": "8.000 – 15.000",
+      "UNC": "12.000 – 25.000"
+    },
+    "referencias": [
+      {
+        "tipo": "Catálogo internacional",
+        "fuente": "Numista N# 15604",
+        "url": "https://en.numista.com/catalogue/pieces15604.html",
+        "precio_usd": "Y# 10.5: 0,38 (G) – 1,10 (VG) – 1,70 (F) – 3,30 (VF) – 6,90 (XF)",
+        "precio_clp": "377 – 1.092 – 1.687 – 3.275 – 6.848",
+        "estado": "G–XF",
+        "nota": "10 Cash Guangxu sin autoridad de acuñación (ceca de Tianjin). Y# 10.3 (sin punto tras KUO): VG/F USD 2,50, VF 6,20. Y# 10.4 (con punto tras KUO): F USD 4,00. Peso de catálogo 7,36 g, diámetro 28 mm."
+      },
+      {
+        "tipo": "Remate internacional",
+        "fuente": "Pesek eAuction #33, lote 375",
+        "url": "https://en.numista.com/catalogue/pieces15604.html",
+        "precio_usd": "3,47",
+        "precio_clp": "3.444",
+        "estado": "VF",
+        "nota": "Venta del 10-08-2026, tipo 10 cash 1907 (variedad no precisada), USD 3,47 + primaje. Otro VF (Pesek, 10-11-2025) quedó desierto."
+      },
+      {
+        "tipo": "Remate internacional",
+        "fuente": "Katz Auction 184, lote 2338",
+        "url": "https://en.numista.com/catalogue/pieces15604.html",
+        "precio_usd": "5,90",
+        "precio_clp": "5.856",
+        "estado": "XF",
+        "nota": "Venta del 27-02-2026, USD 5,90 + primaje. Varios XF de Katz (2024–2026) quedaron desertos. AU: USD 6,36 (Katz 72, 21-12-2022) y USD 9,63 (Katz 61, 07-06-2022)."
+      },
+      {
+        "tipo": "Anuncio internacional",
+        "fuente": "eBay / listados vía Numista",
+        "url": "https://en.numista.com/catalogue/current_sales.php?id=242550",
+        "precio_usd": "9,00 – 70,00 (pedidos, no ventas)",
+        "precio_clp": "8.932 – 69.474",
+        "estado": "Varios",
+        "nota": "Precios pedidos, no adjudicados, de ejemplares 1907 Y# 10. No usarlos como ventas realizadas."
+      }
+    ],
+    "fotos": [
+      "/workspace/monedas-billetes/originales/lote-2026-11-22/25f35c8dc253d5d2d27239c459acce1223371aacb02db842a4de4e3dffd2005a.jpg",
+      "/workspace/monedas-billetes/originales/lote-2026-11-22/3ef26145ee78add846012712927442fa8d00f883bca5cbc9aa484d0c36095cfe.jpg"
+    ]
   }
 ]
