@@ -14,7 +14,7 @@ Cada ficha incluye tipo, país/territorio, continente, denominación, año, épo
 - Música de fondo: "Prelude in C - BWV 846" (J. S. Bach) interpretada por Kevin MacLeod (incompetech.com), licencia CC BY 4.0.
 - Las fotos se publican tal como se suben, sin recortes ni recompresión.
 
-**Totales:** 30 fichas · 30 piezas · 8 países · $48.000 – $99.000 (CLP, venta Chile)
+**Totales:** 35 fichas · 35 piezas · 10 países · $123.000 – $249.000 (CLP, venta Chile)
 
 ## 🏛️ Vitrina web
 **[https://dacam32-del.github.io/vitrina-monedas-billetes/](https://dacam32-del.github.io/vitrina-monedas-billetes/)**
